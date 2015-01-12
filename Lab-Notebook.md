@@ -15,7 +15,7 @@ If working under directory *src/*, **data_reader.read_training_data**('training_
 ### summary of training data (files are under *exp/2015-01-11*)
 - number of peptides: negative non_tm 1087, negative tm 247, positive non_tm 1275, positve tm 45, total 2654.
 - region length distribution of training data
-![](https://github.com/yunyizhu/sigpeptide/blob/master/expriment/2014-01-11/region_length_distribution.png)
+![](https://github.com/yunyizhu/sigpeptide/blob/master/exp/2014-01-11/region_length_distribution.png)
 
 ### The hidden markov model
 Similar to reference 2,  except that the maximum length of h-region is 18. So h-region has 18 states. There is a transition from h1 directly to h2-h14.
