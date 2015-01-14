@@ -21,4 +21,8 @@ If working under directory *src/*, **data_reader.read_training_data**('training_
 Similar to reference 2,  except that the maximum length of h-region is 18. So h-region has 18 states. There is a transition from h1 directly to h2-h14.
 
 Sequence Logo
-![Sequence Logo](http://weblogo.berkeley.edu/cache/fileLRywRI.png)
+
+With the sequence data of 1300+ single peptide, the logo is:
+![Sequence  Logo](http://weblogo.berkeley.edu/cache/file2UyMRq.png)
+
+It's a bit different form those in `_The first method was based on neural networks. SignalP 1.0_`.
