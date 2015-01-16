@@ -19,8 +19,9 @@ If working under directory *src/*, **data_reader.read_training_data**('training_
 
 ### The hidden markov model
 Similar to reference 2,  except that the maximum length of h-region is 18. So h-region has 18 states. There is a transition from h1 directly to h2-h14.
+![model](https://github.com/yunyizhu/sigpeptide/blob/master/exp/hmm_model.png)
 
-Sequence Logo
+### Sequence Logo
 
 With the sequence data of 1300+ single peptide, the logo is:
 ![Sequence  Logo](http://weblogo.berkeley.edu/cache/file2UyMRq.png)
