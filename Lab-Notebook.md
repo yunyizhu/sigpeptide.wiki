@@ -28,5 +28,53 @@ With the sequence data of 1300+ single peptide, the logo is:
 
 It's a bit different form those in `_The first method was based on neural networks. SignalP 1.0_`.
 
+##2015-01-13
+### **hmm.py**
+module for building hmm model and making predictions.
+
 ##2015-01-14
-###
+### cross-validation on training data (files under *exp/2015-01-14*)
+- randomly split data into training set (80%) and testing set (20%), evaluate the prediction. Repeat 10 times.
+- result
+
+repeat|false positive | false negative
+------|---------------|---------------
+ 1|0.458333333333 |  0.25
+2|0.520833333333 |  0.269230769231
+ 3|0.489795918367 |  0.333333333333
+ 4|0.354166666667 | 0.365384615385
+ 5|0.435897435897 |  0.213114754098
+ 6|0.434782608696 |  0.296296296296
+ 7|0.411764705882 |  0.326530612245
+ 8|0.46           |  0.3
+ 9|0.32           | 0.24
+10|0.307692307692 |  0.291666666667
+- hmm model generated based on the whole training dataset is saved for further experiments.
+
+##2015-01-15
+###update code
+We use Viterbi algorithm to predict the region sequence of a peptide sequence, which is quite time-consuming. Since the maximum length of signal peptide in training data is 68, we limit the maximum length of peptide sequence to 100.
+
+###cross-validation on training data (files under *exp/2015-01-15*)
+- use 5-fold crossvalidation to compute the averate error rate. Compute the average error rate of tm and non_tm data separately.
+- result: TM false positive 0.497676236045 false negative 0.259065934066
+
+NonTM false positive 0.433467160166 false negative 0.27352982867
+
+##2015-01-16
+###update code
+Sequences downlowed from database contain letters other than normal amino acid symbols, which should be handled before making prediction on. So when reading in a sequence, '*\**' is deleted, '*B*' is randomly replaced by '*N*' or '*D*' and '*Z*' is randomly replace by '*Q*' or '*E*'. (first step of **Controls for correctness** :) )
+
+###test on synthetic data (files under *exp/2015-01-16*)
+- 100 peptide sequences of length 100 are randomly generated. The occurrence of every amino acid in each position is the same. 
+- 100 peptide sequences of length 100 are generated according to signal peptide model.
+- Ratios of peptides predicted to be signal peptides in the above datasets are: 0.18 in the first dataset, 0.73 in the second dataset.
+
+###test on mouse genome (files under *exp/2015-01-16*)
+- A total of  11,1263 peptides are predicted using our model.
+- Result: 
+
+tm false positive 0.520924369748 false negative 0.264857881137
+
+nontm false positive 0.222034284227 false negative 0.233283803863
+- We observe a high false positive in TM peptides, which is expected since a transmembrane region resembles h-region of signal peptide.
