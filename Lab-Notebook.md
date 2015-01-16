@@ -27,3 +27,6 @@ With the sequence data of 1300+ single peptide, the logo is:
 ![Sequence  Logo](http://weblogo.berkeley.edu/cache/file2UyMRq.png)
 
 It's a bit different form those in `_The first method was based on neural networks. SignalP 1.0_`.
+
+##2015-01-14
+###
