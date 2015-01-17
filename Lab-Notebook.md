@@ -63,7 +63,7 @@ NonTM false positive 0.433467160166 false negative 0.27352982867
 
 ##2015-01-16
 ###update code
-Sequences downlowed from database contain letters other than normal amino acid symbols, which should be handled before making prediction on. So when reading in a sequence, '***' is deleted, '*B*' is randomly replaced by '*N*' or '*D*' and '*Z*' is randomly replace by '*Q*' or '*E*'. (first step of **Controls for correctness** :) )
+Sequences downlowed from database contain letters other than normal amino acid symbols, which should be handled before making prediction on. So when reading in a sequence, '\*' is deleted, '*B*' is randomly replaced by '*N*' or '*D*' and '*Z*' is randomly replace by '*Q*' or '*E*'. (first step of **Controls for correctness** :) )
 
 ###test on synthetic data (files under *exp/2015-01-16*)
 - 100 peptide sequences of length 100 are randomly generated. The occurrence of every amino acid in each position is the same. 
