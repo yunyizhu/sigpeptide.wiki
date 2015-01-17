@@ -68,7 +68,9 @@ Sequences downlowed from database contain letters other than normal amino acid s
 ###test on synthetic data (files under *exp/2015-01-16*)
 - 100 peptide sequences of length 100 are randomly generated. The occurrence of every amino acid in each position is the same. 
 - 100 peptide sequences of length 100 are generated according to signal peptide model.
-- Ratios of peptides predicted to be signal peptides in the above datasets are: 0.18 in the first dataset, 0.73 in the second dataset.
+- 100 peptide sequences of length 100 are generated according to non-signal peptide model.
+- Ratios of peptides predicted to be signal peptides in the above datasets are: 0.18 in the first dataset, 0.73 in the second dataset, 0.44
+- **Need an explanation:* experiment results on 2015-01-15 and on 2015-01-16 show our model is not consistent.
 
 ###test on mouse genome (files under *exp/2015-01-16*)
 - A total of  111,263 peptides are predicted using our model.
