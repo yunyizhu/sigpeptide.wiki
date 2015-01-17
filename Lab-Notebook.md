@@ -71,10 +71,20 @@ Sequences downlowed from database contain letters other than normal amino acid s
 - Ratios of peptides predicted to be signal peptides in the above datasets are: 0.18 in the first dataset, 0.73 in the second dataset.
 
 ###test on mouse genome (files under *exp/2015-01-16*)
-- A total of  11,1263 peptides are predicted using our model.
+- A total of  111,263 peptides are predicted using our model.
 - Result: 
 
 tm false positive 0.520924369748 false negative 0.264857881137
 
 nontm false positive 0.222034284227 false negative 0.233283803863
 - We observe a high false positive in TM peptides, which is expected since a transmembrane region resembles h-region of signal peptide.
+
+##2015-01-17
+
+###test on human genome (files under *exp/2015-01-17*)
+- A total of  216,229 peptides are predicted using our model.
+- Result: 
+
+tm false positive 0.465480208653 false negative 0.235251274581
+
+nontm false positive 0.208058380968 false negative 0.232043448744
