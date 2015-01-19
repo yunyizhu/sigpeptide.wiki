@@ -61,6 +61,9 @@ We use Viterbi algorithm to predict the region sequence of a peptide sequence, w
 
 NonTM false positive 0.433467160166 false negative 0.27352982867
 
+###Transition and emission matrix built from whole training data
+![transition matrix](https://github.com/yunyizhu/sigpeptide/blob/master/exp/2015-01-15/transition.png)
+![emission matrix](https://github.com/yunyizhu/sigpeptide/blob/master/exp/2015-01-15/emission.png)
 ##2015-01-16
 ###update code
 Sequences downlowed from database contain letters other than normal amino acid symbols, which should be handled before making prediction on. So when reading in a sequence, '\*' is deleted, '*B*' is randomly replaced by '*N*' or '*D*' and '*Z*' is randomly replace by '*Q*' or '*E*'. (first step of **Controls for correctness** :) )
