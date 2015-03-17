@@ -95,7 +95,7 @@ tm false positive 0.465480208653 false negative 0.235251274581
 
 nontm false positive 0.208058380968 false negative 0.232043448744
 
-＃＃2015－03－17
+##2015－03－17
 remove redundancy in genomics data
 
 ##test on human genome
