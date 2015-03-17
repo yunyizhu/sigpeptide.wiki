@@ -8,6 +8,7 @@ We are going to build a classifier based on Hidden Markov Model. The region type
 - Write a module to predict signal peptides.
 - Collect proteome data.
 
+
 ## 2015-01-11
 ### **data_reader.py**
 If working under directory *src/*, **data_reader.read_training_data**('training_list.txt') returns a 2D numpy array containing all the training data. One row for one peptide. Columns are in the order of amino acid sequence (char list), region type sequence (char list), numbered region type sequence(string list), signal/non\_signal type(int, 1 for singal and 0 for non\_signal) and tm/non\_tm type(int, 1 for tm and 0 for non\_tm). For example, the row corresponding to the first peptide in the file '*s0.faa*' looks like array([ ['M', 'P', 'F', 'G', 'K', ...],['n', 'n', 'n', 'n', 'n', 'n', 'h', 'h', 'h', ...],['n1', 'n4', 'n5', 'n6', 'n7', 'n8', 'h1', 'h8', 'h9', 'h10', 'h11', ,...],1, 0], dtype=object). Because the data type is numpy.narray, row and column manipulations are easy. For more details, see *data_reader.py* and *README.md* under directory *src/*.
